@@ -1,36 +1,6 @@
 [
     {
-        "aika_str": "05.12. 01:57",
-        "har_ms": 4.02,
-        "laru_ms": 2.6,
-        "laru_fmi_ms": 3.14,
-        "har_dir": 297.0,
-        "delta_t": -0.3,
-        "cloud": 100.0,
-        "gust_ms": 3.4
-    },
-    {
-        "aika_str": "05.12. 02:57",
-        "har_ms": 2.96,
-        "laru_ms": 1.5,
-        "laru_fmi_ms": 3.34,
-        "har_dir": 292.0,
-        "delta_t": -0.3,
-        "cloud": 100.0,
-        "gust_ms": 2.7
-    },
-    {
-        "aika_str": "05.12. 03:57",
-        "har_ms": 3.9,
-        "laru_ms": 1.7,
-        "laru_fmi_ms": 2.83,
-        "har_dir": 286.0,
-        "delta_t": -0.4,
-        "cloud": 100.0,
-        "gust_ms": 2.5
-    },
-    {
-        "aika_str": "05.12. 04:57",
+        "aika_str": "05.12. 04:48",
         "har_ms": 4.16,
         "laru_ms": 1.8,
         "laru_fmi_ms": 3.44,
@@ -40,7 +10,7 @@
         "gust_ms": 2.3
     },
     {
-        "aika_str": "05.12. 05:57",
+        "aika_str": "05.12. 05:48",
         "har_ms": 3.95,
         "laru_ms": 1.5,
         "laru_fmi_ms": 2.61,
@@ -50,7 +20,7 @@
         "gust_ms": 2.2
     },
     {
-        "aika_str": "05.12. 06:57",
+        "aika_str": "05.12. 06:48",
         "har_ms": 4.21,
         "laru_ms": 2.0,
         "laru_fmi_ms": 3.03,
@@ -60,7 +30,7 @@
         "gust_ms": 2.7
     },
     {
-        "aika_str": "05.12. 07:57",
+        "aika_str": "05.12. 07:48",
         "har_ms": 3.48,
         "laru_ms": 2.0,
         "laru_fmi_ms": 2.53,
@@ -70,7 +40,7 @@
         "gust_ms": 3.2
     },
     {
-        "aika_str": "05.12. 08:57",
+        "aika_str": "05.12. 08:48",
         "har_ms": 3.28,
         "laru_ms": 1.5,
         "laru_fmi_ms": 2.14,
@@ -80,7 +50,7 @@
         "gust_ms": 2.2
     },
     {
-        "aika_str": "05.12. 09:57",
+        "aika_str": "05.12. 09:48",
         "har_ms": 2.82,
         "laru_ms": 1.6,
         "laru_fmi_ms": 1.75,
@@ -90,7 +60,7 @@
         "gust_ms": 2.4
     },
     {
-        "aika_str": "05.12. 10:57",
+        "aika_str": "05.12. 10:48",
         "har_ms": 2.52,
         "laru_ms": 1.1,
         "laru_fmi_ms": 1.63,
@@ -100,7 +70,7 @@
         "gust_ms": 1.7
     },
     {
-        "aika_str": "05.12. 11:57",
+        "aika_str": "05.12. 11:48",
         "har_ms": 2.34,
         "laru_ms": 1.2,
         "laru_fmi_ms": 1.4,
@@ -110,7 +80,7 @@
         "gust_ms": 1.8
     },
     {
-        "aika_str": "05.12. 12:57",
+        "aika_str": "05.12. 12:48",
         "har_ms": 2.51,
         "laru_ms": 1.1,
         "laru_fmi_ms": 1.88,
@@ -120,7 +90,7 @@
         "gust_ms": 1.6
     },
     {
-        "aika_str": "05.12. 13:57",
+        "aika_str": "05.12. 13:48",
         "har_ms": 4.18,
         "laru_ms": 1.8,
         "laru_fmi_ms": 3.07,
@@ -130,7 +100,7 @@
         "gust_ms": 2.3
     },
     {
-        "aika_str": "05.12. 14:57",
+        "aika_str": "05.12. 14:48",
         "har_ms": 4.72,
         "laru_ms": 2.1,
         "laru_fmi_ms": 2.89,
@@ -140,7 +110,7 @@
         "gust_ms": 3.0
     },
     {
-        "aika_str": "05.12. 15:57",
+        "aika_str": "05.12. 15:48",
         "har_ms": 2.85,
         "laru_ms": 1.5,
         "laru_fmi_ms": 1.83,
@@ -150,7 +120,7 @@
         "gust_ms": 3.2
     },
     {
-        "aika_str": "05.12. 16:57",
+        "aika_str": "05.12. 16:48",
         "har_ms": 5.88,
         "laru_ms": 2.3,
         "laru_fmi_ms": 1.93,
@@ -160,7 +130,7 @@
         "gust_ms": 2.9
     },
     {
-        "aika_str": "05.12. 17:57",
+        "aika_str": "05.12. 17:48",
         "har_ms": 10.63,
         "laru_ms": 4.7,
         "laru_fmi_ms": 7.92,
@@ -170,7 +140,7 @@
         "gust_ms": 5.9
     },
     {
-        "aika_str": "05.12. 18:57",
+        "aika_str": "05.12. 18:48",
         "har_ms": 11.55,
         "laru_ms": 5.1,
         "laru_fmi_ms": 8.71,
@@ -180,7 +150,7 @@
         "gust_ms": 6.4
     },
     {
-        "aika_str": "05.12. 19:57",
+        "aika_str": "05.12. 19:48",
         "har_ms": 12.33,
         "laru_ms": 3.8,
         "laru_fmi_ms": 9.39,
@@ -190,7 +160,7 @@
         "gust_ms": 4.8
     },
     {
-        "aika_str": "05.12. 20:57",
+        "aika_str": "05.12. 20:48",
         "har_ms": 12.85,
         "laru_ms": 6.3,
         "laru_fmi_ms": 9.9,
@@ -200,7 +170,7 @@
         "gust_ms": 8.0
     },
     {
-        "aika_str": "05.12. 21:57",
+        "aika_str": "05.12. 21:48",
         "har_ms": 13.13,
         "laru_ms": 3.7,
         "laru_fmi_ms": 10.19,
@@ -210,7 +180,7 @@
         "gust_ms": 4.7
     },
     {
-        "aika_str": "05.12. 22:57",
+        "aika_str": "05.12. 22:48",
         "har_ms": 13.2,
         "laru_ms": 5.0,
         "laru_fmi_ms": 10.3,
@@ -220,7 +190,7 @@
         "gust_ms": 6.5
     },
     {
-        "aika_str": "05.12. 23:57",
+        "aika_str": "05.12. 23:48",
         "har_ms": 13.0,
         "laru_ms": 4.3,
         "laru_fmi_ms": 10.02,
@@ -230,7 +200,7 @@
         "gust_ms": 5.5
     },
     {
-        "aika_str": "06.12. 00:57",
+        "aika_str": "06.12. 00:48",
         "har_ms": 12.78,
         "laru_ms": 5.5,
         "laru_fmi_ms": 9.09,
@@ -238,5 +208,35 @@
         "delta_t": -1.0,
         "cloud": 100.0,
         "gust_ms": 7.2
+    },
+    {
+        "aika_str": "06.12. 01:48",
+        "har_ms": 11.99,
+        "laru_ms": 5.3,
+        "laru_fmi_ms": 8.81,
+        "har_dir": 254.0,
+        "delta_t": -0.9,
+        "cloud": 100.0,
+        "gust_ms": 7.1
+    },
+    {
+        "aika_str": "06.12. 02:48",
+        "har_ms": 11.91,
+        "laru_ms": 5.4,
+        "laru_fmi_ms": 8.23,
+        "har_dir": 252.0,
+        "delta_t": -0.9,
+        "cloud": 100.0,
+        "gust_ms": 6.8
+    },
+    {
+        "aika_str": "06.12. 03:48",
+        "har_ms": 11.4,
+        "laru_ms": 5.0,
+        "laru_fmi_ms": 8.05,
+        "har_dir": 256.0,
+        "delta_t": -0.8,
+        "cloud": 100.0,
+        "gust_ms": 6.7
     }
 ]
