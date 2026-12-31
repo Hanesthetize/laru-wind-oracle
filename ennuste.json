@@ -1,6 +1,6 @@
 [
     {
-        "aika_str": "31.12. 07:45",
+        "aika_str": "31.12. 07:59",
         "har_ms": 7.37,
         "laru_ms": 2.6,
         "laru_fmi_ms": 6.1,
@@ -10,7 +10,7 @@
         "gust_ms": 3.2
     },
     {
-        "aika_str": "31.12. 08:45",
+        "aika_str": "31.12. 08:59",
         "har_ms": 6.9,
         "laru_ms": 2.7,
         "laru_fmi_ms": 6.02,
@@ -20,7 +20,7 @@
         "gust_ms": 3.6
     },
     {
-        "aika_str": "31.12. 09:45",
+        "aika_str": "31.12. 09:59",
         "har_ms": 7.02,
         "laru_ms": 4.0,
         "laru_fmi_ms": 5.33,
@@ -30,7 +30,7 @@
         "gust_ms": 4.9
     },
     {
-        "aika_str": "31.12. 10:45",
+        "aika_str": "31.12. 10:59",
         "har_ms": 6.5,
         "laru_ms": 3.6,
         "laru_fmi_ms": 5.71,
@@ -40,7 +40,7 @@
         "gust_ms": 5.0
     },
     {
-        "aika_str": "31.12. 11:45",
+        "aika_str": "31.12. 11:59",
         "har_ms": 7.06,
         "laru_ms": 2.9,
         "laru_fmi_ms": 5.48,
@@ -50,7 +50,7 @@
         "gust_ms": 3.5
     },
     {
-        "aika_str": "31.12. 12:45",
+        "aika_str": "31.12. 12:59",
         "har_ms": 7.53,
         "laru_ms": 3.9,
         "laru_fmi_ms": 6.27,
@@ -60,7 +60,7 @@
         "gust_ms": 4.7
     },
     {
-        "aika_str": "31.12. 13:45",
+        "aika_str": "31.12. 13:59",
         "har_ms": 8.15,
         "laru_ms": 3.7,
         "laru_fmi_ms": 6.8,
@@ -70,7 +70,7 @@
         "gust_ms": 4.5
     },
     {
-        "aika_str": "31.12. 14:45",
+        "aika_str": "31.12. 14:59",
         "har_ms": 8.13,
         "laru_ms": 3.3,
         "laru_fmi_ms": 7.08,
@@ -80,7 +80,7 @@
         "gust_ms": 4.2
     },
     {
-        "aika_str": "31.12. 15:45",
+        "aika_str": "31.12. 15:59",
         "har_ms": 7.76,
         "laru_ms": 3.3,
         "laru_fmi_ms": 6.53,
@@ -90,7 +90,7 @@
         "gust_ms": 4.3
     },
     {
-        "aika_str": "31.12. 16:45",
+        "aika_str": "31.12. 16:59",
         "har_ms": 7.61,
         "laru_ms": 2.9,
         "laru_fmi_ms": 6.23,
@@ -100,7 +100,7 @@
         "gust_ms": 3.6
     },
     {
-        "aika_str": "31.12. 17:45",
+        "aika_str": "31.12. 17:59",
         "har_ms": 7.5,
         "laru_ms": 3.0,
         "laru_fmi_ms": 6.25,
@@ -110,7 +110,7 @@
         "gust_ms": 3.8
     },
     {
-        "aika_str": "31.12. 18:45",
+        "aika_str": "31.12. 18:59",
         "har_ms": 7.49,
         "laru_ms": 5.8,
         "laru_fmi_ms": 6.03,
@@ -120,7 +120,7 @@
         "gust_ms": 7.1
     },
     {
-        "aika_str": "31.12. 19:45",
+        "aika_str": "31.12. 19:59",
         "har_ms": 7.86,
         "laru_ms": 4.1,
         "laru_fmi_ms": 6.63,
@@ -130,7 +130,7 @@
         "gust_ms": 5.0
     },
     {
-        "aika_str": "31.12. 20:45",
+        "aika_str": "31.12. 20:59",
         "har_ms": 8.09,
         "laru_ms": 4.5,
         "laru_fmi_ms": 6.82,
@@ -140,7 +140,7 @@
         "gust_ms": 5.5
     },
     {
-        "aika_str": "31.12. 21:45",
+        "aika_str": "31.12. 21:59",
         "har_ms": 8.29,
         "laru_ms": 3.1,
         "laru_fmi_ms": 7.07,
@@ -150,7 +150,7 @@
         "gust_ms": 3.8
     },
     {
-        "aika_str": "31.12. 22:45",
+        "aika_str": "31.12. 22:59",
         "har_ms": 8.59,
         "laru_ms": 4.5,
         "laru_fmi_ms": 7.43,
@@ -160,7 +160,7 @@
         "gust_ms": 6.0
     },
     {
-        "aika_str": "31.12. 23:45",
+        "aika_str": "31.12. 23:59",
         "har_ms": 9.27,
         "laru_ms": 3.8,
         "laru_fmi_ms": 7.96,
@@ -170,7 +170,7 @@
         "gust_ms": 4.8
     },
     {
-        "aika_str": "01.01. 00:45",
+        "aika_str": "01.01. 00:59",
         "har_ms": 9.41,
         "laru_ms": 3.4,
         "laru_fmi_ms": 8.15,
@@ -180,7 +180,7 @@
         "gust_ms": 4.2
     },
     {
-        "aika_str": "01.01. 01:45",
+        "aika_str": "01.01. 01:59",
         "har_ms": 9.72,
         "laru_ms": 3.2,
         "laru_fmi_ms": 8.4,
@@ -190,7 +190,7 @@
         "gust_ms": 4.0
     },
     {
-        "aika_str": "01.01. 02:45",
+        "aika_str": "01.01. 02:59",
         "har_ms": 9.75,
         "laru_ms": 3.4,
         "laru_fmi_ms": 8.14,
@@ -200,7 +200,7 @@
         "gust_ms": 4.2
     },
     {
-        "aika_str": "01.01. 03:45",
+        "aika_str": "01.01. 03:59",
         "har_ms": 10.16,
         "laru_ms": 4.4,
         "laru_fmi_ms": 8.68,
@@ -210,7 +210,7 @@
         "gust_ms": 5.5
     },
     {
-        "aika_str": "01.01. 04:45",
+        "aika_str": "01.01. 04:59",
         "har_ms": 10.29,
         "laru_ms": 4.3,
         "laru_fmi_ms": 8.94,
@@ -220,7 +220,7 @@
         "gust_ms": 5.4
     },
     {
-        "aika_str": "01.01. 05:45",
+        "aika_str": "01.01. 05:59",
         "har_ms": 9.88,
         "laru_ms": 5.2,
         "laru_fmi_ms": 8.57,
@@ -230,7 +230,7 @@
         "gust_ms": 6.7
     },
     {
-        "aika_str": "01.01. 06:45",
+        "aika_str": "01.01. 06:59",
         "har_ms": 10.05,
         "laru_ms": 3.2,
         "laru_fmi_ms": 8.29,
